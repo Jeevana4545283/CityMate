@@ -112,3 +112,5 @@ CLIENT_URL=http://localhost:5173
 | **Service Provider** | `ravi@example.com` | `password123` | Certified electrician & fan repair handyman |
 | **Property Owner** | `ananya@example.com` | `password123` | Owner of luxury student PGs in Gachibowli |
 | **Admin** | `admin@citymate.com` | `password123` | Platform Administrator |
+
+Updated by a contributor for Q4 Git practical.
